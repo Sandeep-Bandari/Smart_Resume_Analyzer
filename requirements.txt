@@ -1,0 +1,11 @@
+streamlit
+spacy
+pandas
+pymysql
+pdfminer.six
+plotly
+scikit-learn
+openpyxl
+pillow
+
+python -m spacy download en_core_web_sm
